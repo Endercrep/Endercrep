@@ -1,6 +1,6 @@
 # Endercrep
 
-İlgimi çeken mühendislik hesapları üzerine Python ile kapasitem yettiğince yeniden üretilebilir analizler yapıyorum. Her çalışma açık veri, kontrol betiği ve dürüst sınır notlarıyla birlikte paylaşılır.
+İlgimi çeken mühendislik hesapları üzerine Python ile kapasitem yettiğince yeniden üretilebilir analizler yapıyorum. Her çalışma açık veri ve betiği ile birlikte  paylaşılır.
 
 Reproducible Python analyses focused on FPV drones and engineering calculations. Every project documents its inputs, verification checks, and model limits.
 
